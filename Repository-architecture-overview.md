@@ -37,4 +37,7 @@ When you've finished your modifications a Pull Request should be opened, 'cause 
 
 **Important:❗** It's necessary to put a semantic title and description before closing the PR, because this information is used as release description.
 
+## CI/CD
+
+At the end of a pull request is started CI/CD pipeline, which generates the Github release with game.exe.
 
