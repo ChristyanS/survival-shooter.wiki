@@ -4,7 +4,7 @@ Throughout this session we show each step of the configuration of this repositor
 
 
 ### CI/CD diagram overview
-![continuous integration](https://i.ibb.co/98BwYBF/imagem-2021-05-30-115328.png)
+![continuous integration](https://i.ibb.co/j8T5cTj/imagem-2021-05-30-142447.png)
 
 (this diagram is [also available on Miro](https://miro.com/app/board/o9J_lBwSnTk=/) for bigger text)
 
