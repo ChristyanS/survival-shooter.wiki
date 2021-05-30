@@ -10,7 +10,7 @@ Throughout this session we show each step of the configuration of this repositor
 
 ## Branches
 The fist thing you should know to work on this project is how to configure your branch correctly. Every branches must be liked to an issue, be it a feature or bug. Choose the issue you will work on and create a branch following the pattern `{issue type}/#{issue number}-{description}`. Sample: `feature/#12-add-hello-world`.
-* issue type: feature or bugfix
+* **issue type**: feature or bugfix
 
 ### branch workflow diagram
 ![branch workflow](https://i.ibb.co/gwZYMMR/Captura-de-tela-2021-05-30-105740.png)
