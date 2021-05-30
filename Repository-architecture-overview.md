@@ -28,7 +28,10 @@ We use auto semantic versioning so the commits should following the patter bello
 
 PS: Remember to always update your preferred branch using rebase method
 
+## Pull Request
 
-
-
+When you've finished your modifications a Pull Request should be opened, 'cause this repository don't allow commit directly from `main` branch. The Pr can only be accept if all status checks have been completed.
+* **Semantic pull request:** checks if the PR has semantic patterner.
+* **Unit test:** will run all unit tests and if any fail will prevent the PR from being completed. 
+* **Quality Gate:** this step verify the code quality as reliability, security, duplications and maintainability.
 
